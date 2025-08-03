@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jewelry Making Reels</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #d6a2b2;
+    }
+
+    /* Header */
+    .top-bar {
+      background: linear-gradient(to right, #ff9a9e, #fad0c4, #fbc2eb);
+      color: rgb(24, 23, 23);
+      text-align: center;
+      padding: 1rem 0;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Logo section */
+    .logo {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      color: #693434;
+    }
+
+    .logo img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      border: 3px solid #ffc107;
+    }
+
+    .logo h1 {
+      margin: 10px 0 0;
+      font-size: 30px;
+      font-weight: bold;
+      -webkit-background-clip: text;
+      color: black;
+    }
+
+    .reels-container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding: 20px;
+      align-items: center;
+    }
+
+    .reel {
+      width: 300px;
+      height: 500px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      background-color: #000;
+    }
+
+    .reel video,
+    .reel iframe {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background-color: #ff66b2;
+      color: white;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ✅ Corrected top-bar & logo section -->
+  <header class="top-bar">
+    <div class="logo">
+      <img src="photos/WhatsApp Image 2025-05-21 at 20.54.32_87e2b8a4.jpg" alt="Tales of Terra Logo">
+      <h1>Tales of Terra</h1>
+      <p>Sparkle with the Story of Nature – Handmade with Love</p>
+      <p><b><u>Behind the Scenes - Handmade Jewelry Making ✨</u></b></p>
+    </div>
+  </header>
+
+  <!-- ✅ Reels Section -->
+  <div class="reels-container">
+    <div class="reel"><video src="Vidoes/1.mp4" controls autoplay muted loop></video></div>
+    <div class="reel"><video src="Vidoes/2.mp4" controls autoplay muted loop></video></div>
+    <div class="reel"><video src="Vidoes/3.mp4" controls autoplay muted loop></video></div>
+    <div class="reel"><video src="Vidoes/4.mp4" controls autoplay muted loop></video></div>
+    <div class="reel"><video src="Vidoes/5.mp4" controls autoplay muted loop></video></div>
+    <div class="reel"><video src="Vidoes/1.mp4" controls autoplay muted loop></video></div>
+    <div class="reel"><video src="Vidoes/2.mp4" controls autoplay muted loop></video></div>
+    <div class="reel"><video src="Vidoes/3.mp4" controls autoplay muted loop></video></div>
+    <div class="reel"><video src="Vidoes/4.mp4" controls autoplay muted loop></video></div>
+    <div class="reel"><video src="Vidoes/5.mp4" controls autoplay muted loop></video></div>
+  </div>
+
+  <footer>© 2025 Tales of Terra. All rights reserved.</footer>
+
+</body>
+</html>

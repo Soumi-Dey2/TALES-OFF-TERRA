@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+ background: linear-gradient(to bottom right, #e0905b, #fcefee);
+  color: #333;
+  padding: 40px 10px;
+  text-align: center;
+}
+
+/* General Headings */
+h1 {
+  font-size: 2.8rem;
+  margin-bottom: 40px;
+  color: #b85c38;
+  text-shadow: 1px 1px 2px #d7a27c;
+}
+
+/* ============================
+      HEADER / HERO SECTION
+============================ */
+.hero {
+  background: url('https://market-resized.envatousercontent.com/photodune.net/EVA/TRX/03/3c/ca/f2/46/v1_E10/E107Z5WW.jpg?auto=format&q=94&mark=https%3A%2F%2Fassets.market-storefront.envato-static.com%2Fwatermarks%2Fphoto-260724.png&opacity=0.2&cf_fit=contain&w=590&h=393&s=8f1dc76e10d037119faf9e299a8da19f018a44ccc3a86fe48426e0e0eed0dffe') no-repeat center center/cover;
+  padding: 100px 20px;
+  text-align: center;
+  color: #4b2e1f;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: '';
+  background: url('hero-bg.png') no-repeat center center/cover;
+  opacity: 0.1;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-line-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  margin: auto;
+}
+.top-bar {
+  background: linear-gradient(to right, #ff9a9e, #fad0c4, #fbc2eb);
+  color: rgb(26, 24, 24);
+  text-align: center;
+  padding: 1rem 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 30px;
+  font-weight: bold;
+  gap: 10px;
+  color: #693434;
+}
+
+.logo img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 3px solid #ffc107;
+}
+
+.logo span {
+  font-weight: 900;
+  font-size: 30px;
+  background: linear-gradient(45deg, #f9d423, #ff4e50, #fbc2eb, #a1c4fd);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.logo h1 {
+  font-size: 2.5rem;
+  color: #fff;
+  text-shadow: 1px 1px 4px #ff6f91;
+}
+
+.hero h1 {
+  display: flex;
+  justify-content: flex-end;
+  font-size: 48px;
+  font-weight: 700;
+  color: #a34f2d;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 18px;
+  color: #5e4634;
+  margin-bottom: 30px;
+}
+
+/* ============================
+        TEAM SECTION
+============================ */
+.left,.right {
+display:inline-block;
+width:49%;
+vertical-align:top;
+}
+
+/* ============================
+       ABOUT SECTION
+============================ */
+.about-hero {
+  background: url('https://img.freepik.com/premium-photo/gold-jewelry-accessories-marble_1195984-10263.jpg?semt=ais_hybrid&w=740') no-repeat center center/cover;
+  padding: 80px 20px;
+  text-align: center;
+  color: #4b2e1f;
+}
+
+.about-hero h2 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.about-hero p {
+  font-size: 20px;
+  font-style: italic;
+}
+
+.about-content {
+  padding: 50px 30px;
+  background: url('https://img.freepik.com/premium-vector/pale-pink-background-with-handmade-floral-ornament-ornament-folk-style-decor-wallpapers-covers-backgrounds-cards-presentations_746006-838.jpg') no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.about-box {
+  background: linear-gradient(135deg, #ffe6fa, #e0eaff);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.about-box h3 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #8e44ad;
+}
+
+.about-box p,
+.about-box ul {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.about-box ul {
+  padding-left: 20px;
+}
+
+.about-box ul li::before {
+  content: "🌟 ";
+}
+
+/* ============================
+         GALLERY
+============================ */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery img {
+  width: 200px;
+  border-radius: 15px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* ============================
+         FOOTER
+============================ */
+footer {
+  background: linear-gradient(to right, #fcb69f, #ffecd2);
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: #4b2e1f;
+}
+
+/* ============================
+      RESPONSIVENESS
+============================ */
+@media (max-width: 600px) {
+  .team-wrapper {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    max-width: 90%;
+  }
+
+  .hero-line-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-content {
+    padding: 30px 15px;
+  }
+
+  .gallery img {
+    width: 100%;
+    max-width: 300px;
+  }
+}
